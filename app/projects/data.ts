@@ -15,6 +15,7 @@ export const projects: ProjectItem[] = [
       "Halaman utama hanya menampilkan 3 proyek terbaru agar tetap ringkas dan mudah dipindai, sedangkan arsip lengkap berada di /projects dan studi kasus detail di /projects/[slug]. Bagian Blog memanfaatkan nested layout dengan sub-navigasi (Tips, Places, Affiliate).",
       "Dibangun menggunakan Next.js 16 App Router, React 19, TypeScript strict, dan Tailwind CSS v4 dengan dukungan mode terang dan gelap otomatis.",
     ],
+    demoUrl: "https://briyan.my.id",
     repoUrl: "https://github.com/BriyanNicho/briyan-app",
   },
   {
